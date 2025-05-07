@@ -1,1 +1,1 @@
-Temp
+#### [ian 작업일지](https://github.com/100-hours-a-week/18-team-timeline-cloud/wiki/ian-%EC%9E%91%EC%97%85%EC%9D%BC%EC%A7%80)
